@@ -1,35 +1,34 @@
 # Easy Hospital 🏥
 
-A Flutter-based hospital management mobile application.
+A Flutter-based hospital management mobile application built with Flutter and Dart.
 
 ## 📱 About
 
-Easy Hospital is a mobile application built with Flutter and Dart, designed to provide a simple and user-friendly experience for hospital-related workflows.
+Easy Hospital is a Flutter mobile application focused on providing a clean and user-friendly interface for hospital-related workflows.
+
+The project demonstrates Flutter UI development, reusable widgets, and authentication-related screens.
 
 ## ✨ Features
 
-* Clean and responsive Flutter UI
-* Hospital management screens
-* Reusable Flutter widgets
+* Flutter-based mobile application
+* Authentication screens
+* Reusable custom widgets
+* Clean and responsive UI
 * Android and iOS support
-* Structured Flutter project architecture
 
 ## 🛠️ Tech Stack
 
-* Flutter
-* Dart
-* Material UI
-* Android
-* iOS
+* **Flutter**
+* **Dart**
+* **Material UI**
 
 ## 📂 Project Structure
 
 ```text
 lib/
-├── screens/
+├── pages/
+│   └── auth/
 ├── widgets/
-├── models/
-├── services/
 └── main.dart
 ```
 
@@ -56,4 +55,4 @@ flutter run
 
 Flutter Developer
 
-GitHub: https://github.com/Pradyumna2022
+[GitHub](https://github.com/Pradyumna2022)
